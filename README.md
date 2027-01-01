@@ -1,56 +1,63 @@
-# Atmosphere Desktop
+# Atmosphere Desktop for Mac
 
-**Snow on your windows. Rain on the Bosphorus.**  
-Version 1.0.0 · Apple Silicon · macOS 14 or later · Turkish controls · [Türkçe](#türkçe)
+**Snow settles on your windows. Move one and it falls away.**<br>
+Apple Silicon · macOS 14+ · Turkish controls · [Türkçe](#türkçe)
 
-![An Alpine cabin at sunset with snow on the fir trees and the roof](alpine.webp)
+[**Get Atmosphere Desktop on Gumroad · US$9.99 once**](https://berkeyaykin.gumroad.com/l/atmosphere-desktop?utm_source=github&utm_medium=referral&utm_campaign=launch) · [18-second demo · MP4](https://github.com/BerkeY52/atmosphere-desktop/releases/download/v1.0.0/Atmosphere-Desktop-for-Mac-EN.mp4)
 
-[Watch the 14-second preview in HD](preview.mp4)
+![Snow settling on a Mac window, sliding off a cabin roof and giving way to rain over Istanbul](window-snow.webp)
 
-[**Get Atmosphere Desktop for Mac · US$9.99**](https://berkeyaykin.gumroad.com/l/atmosphere-desktop)  
-One-time purchase · No subscription
+One person can use all 1.x versions indefinitely on up to two personal Macs. No subscription.
 
-One person may use all 1.x versions indefinitely on up to two personal Macs.
+## From an Alpine cabin to the Bosphorus
 
-Download the signed, Apple-notarized app from your Gumroad receipt. After we verify your order, we send your personal code separately. Paste it into **Lisans kodu** and select **Etkinleştir**. Your Mac verifies the code offline.
+Snow collects on the fir branches, the cabin roof and the edges of your open windows. Drag a window to shake it loose. Your clicks pass through to the apps underneath.
 
-## A window onto the weather
+![A cabin in the 3D Alpine valley at sunset](alpine.webp)
 
-In the 3D Alpine valley, daylight moves across the hills and through the mist. Snow settles on branches and roofs. Move a Mac window and the snow on its edges tumbles off. Your clicks still reach the apps underneath.
+In Istanbul, raindrops meet on the glass and slide past the lights of Maiden’s Tower. Listen to the rain or keep it quiet. You can pause both scenes from the menu bar.
 
-![Maiden’s Tower reflected in the Bosphorus, seen through raindrops on glass](istanbul.webp)
+![Maiden’s Tower reflected in the Bosphorus at dusk](istanbul.webp)
 
-Choose Istanbul and watch the last light fade from the water. Drops spread against the glass, draw together and slide down, catching the light of the tower. Turn on the sound of rain or keep the room quiet.
+| Setting | What happens |
+| --- | --- |
+| Manual | Set the wind and precipitation yourself. |
+| Daylight | Your Mac calculates the sun’s position for your chosen city using its clock. |
+| Live weather | Optional airport observations adjust wind and precipitation intensity. The scene determines whether you see snow or rain. |
 
-![A window corner as frost melts and water collects and slides away](glass.webp)
+**Privacy.** Live weather is off by default. When enabled, it sends the selected airport code to NOAA. No location permission is required. The glass effects use the app’s artwork without sampling other windows.
 
-| Control | What it does |
-|---|---|
-| Daylight | Uses your clock and a selected city to calculate the sun’s position offline. |
-| Live weather | Matches wind and precipitation intensity to a nearby airport report. The scene decides whether you see rain or snow. |
-| Manual mode | Lets you set wind, snowfall or rain yourself. Pause effects from the menu bar. |
+<details>
+<summary><strong>Download and activate · Turkish interface guide</strong></summary>
 
-**Privacy** · Live weather is off by default. When enabled, it sends the airport code to NOAA. No device location permission is required. The glass effect uses the app’s artwork and does not sample other apps’ screen contents.
+1. Download the signed, Apple-notarized Mac app from your Gumroad receipt.
+2. We send your personal code separately after verifying your order.
+3. Paste it into **Lisans kodu** (license code) and select **Etkinleştir** (activate). Your Mac verifies the code offline. Use the same code on your second personal Mac.
+
+For help, reply to the receipt email with your order number and macOS version. Keep your code private.
+
+</details>
 
 ## Türkçe
 
-**Boğaz’da yağmur, pencerenizin kenarında kar.** Atmosphere Desktop, Apple Silicon işlemcili Mac’ler için geliştirilen bir masaüstü hava durumu uygulamasıdır.
+**Pencerenize kar yağsın. Sürüklediğinizde kenarında biriken kar dökülsün.**
 
-[**Mac için Atmosphere Desktop’ı satın al · 9,99 USD**](https://berkeyaykin.gumroad.com/l/atmosphere-desktop)  
-Tek seferlik ödeme · Abonelik yok
+[**Gumroad’dan satın al · Tek seferlik 9,99 USD**](https://berkeyaykin.gumroad.com/l/atmosphere-desktop?utm_source=github&utm_medium=referral&utm_campaign=launch) · [18 saniyelik Türkçe video · MP4](https://github.com/BerkeY52/atmosphere-desktop/releases/download/v1.0.0/Atmosphere-Desktop-Mac-TR.mp4)
 
-Bir kullanıcı, tüm 1.x sürümlerini en fazla iki kişisel Mac’inde süresiz kullanabilir.
+Apple Silicon işlemcili Mac ve macOS 14 veya üzeri gerekir. Kontrol paneli Türkçedir. Bir kullanıcı tüm 1.x sürümlerini en fazla iki kişisel Mac’inde süresiz kullanabilir. Abonelik yoktur.
 
-Apple Silicon işlemcili Mac ve macOS 14 veya üzeri gerekir. Kontrol paneli Türkçedir. Apple’ın noter denetiminden geçmiş imzalı uygulamayı Gumroad makbuzundaki bağlantıdan indirin. Siparişiniz doğrulandıktan sonra ayrıca göndereceğimiz kodu **Lisans kodu** alanına yapıştırıp **Etkinleştir** seçeneğine tıklayın. Kod çevrimdışı doğrulanır.
+![Örnek pencerenin kenarında oluşan kırağı ve su damlaları](glass.webp)
 
-- **İstanbul.** Kız Kulesi’nin ışıkları denize yansırken yağmur damlaları cama çarpıp süzülür. Yağmur sesini isterseniz açabilirsiniz.
-- **Alp Vadisi.** Işık, kar örtüsünün ve sisin üzerinde ilerler. Pencerenizi taşıdığınızda kenarına tutunan kar dökülür. Tıklamalarınız alttaki uygulamalara ulaşır.
-- **Canlı hava.** İstanbul, Ankara, İzmir, Antalya, Londra, Berlin ve New York için havalimanı gözlemleri kullanılabilir. Rüzgârı ve yağış yoğunluğunu gözlem, yağış türünü sahne belirler. İstediğiniz an elle ayarlayabilirsiniz.
-- **Gizlilik.** Gün ışığı çevrimdışı hesaplanır. Canlı hava varsayılan olarak kapalıdır. Açtığınızda seçilen istasyon kodu NOAA’ya iletilir. Konum izni gerekmez. Cam efektleri diğer uygulamaların ekran içeriğini okumaz.
+- **Alp Vadisi.** Kar, çatılara, çam dallarına ve açık pencerelerinizin kenarına tutunur. Pencereyi taşıyınca biriken kar dökülür. Tıklamalarınız alttaki uygulamaya ulaşır.
+- **İstanbul.** Kız Kulesi’nin önünde yağmur damlaları camda birleşip süzülür. Yağmur sesini açabilir veya efektleri menü çubuğundan duraklatabilirsiniz.
+- **Gün ışığı ve hava durumu.** Işığı şehrin saatine göre ayarlayın. İstanbul, Ankara, İzmir, Antalya, Londra, Berlin ve New York için havalimanı gözlemleriyle rüzgâr ve yağış yoğunluğu değişebilir. Yağış türünü sahne belirler.
+- **Gizlilik.** Gün ışığı çevrimdışı hesaplanır. Canlı hava varsayılan olarak kapalıdır. Açıldığında seçtiğiniz istasyon kodu NOAA’ya iletilir. Konum izni gerekmez.
 
-[İstanbul videosunu izle](preview.mp4)
+**Kurulum.** İmzalı ve Apple’ın noter denetiminden geçen uygulamayı Gumroad makbuzunuzdan indirin. Siparişinizi doğruladıktan sonra etkinleştirme kodunu ayrıca göndeririz. Kodu **Lisans kodu** alanına yapıştırıp **Etkinleştir** seçeneğine tıklayın. İkinci kişisel Mac’inizde aynı kodu kullanın. Doğrulama çevrimdışı çalışır.
 
 ---
 
-This repository contains preview media only. The accelerated light and rain sequence and the simulated window close-up are engine demonstrations.<br>
-Bu depoda yalnızca tanıtım dosyaları bulunur. Hızlandırılmış ışık ve yağmur geçişleri ile örnek pencere yakın çekimi motorun ürettiği gösterimlerdir.
+[İstanbul · 14 saniyelik ek video](preview.mp4) · [Version 1.0.0](https://github.com/BerkeY52/atmosphere-desktop/releases/tag/v1.0.0)
+
+This repository contains preview media only. The engine demos use a sample window, close-ups and accelerated lighting.<br>
+Bu depoda tanıtım materyalleri bulunur. Motor gösterimlerinde örnek pencere, yakın çekimler ve hızlandırılmış ışık geçişleri kullanılmıştır.
