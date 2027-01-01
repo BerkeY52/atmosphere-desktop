@@ -7,7 +7,9 @@ A desktop weather app for Apple Silicon Macs · 0.9.0 Beta 10 · [Türkçe](#tü
 
 [Watch the 14-second preview in HD](preview.mp4)
 
-**One-time purchase planned** · No subscription. Sales have not started. To hear when the paid Mac edition launches, choose **Watch → Custom → Releases** at the top of this repository.
+**US$9.99 · One-time purchase · No subscription**
+
+Sales have not started. To hear when the paid Mac edition launches, choose **Watch → Custom → Releases** at the top of this repository.
 
 ## A window onto the weather
 
@@ -31,7 +33,9 @@ In the 3D Alpine valley, daylight moves across the hills and through the mist. S
 
 **Boğaz’da yağmur, pencerenizin kenarında kar.** Atmosphere Desktop, Apple Silicon işlemcili Mac’ler için geliştirilen bir masaüstü hava durumu uygulamasıdır.
 
-**Tek seferlik ödeme planlıyoruz.** Abonelik yok. Satış henüz başlamadı. Yayın duyurusunu almak için sayfanın üstünden **Watch → Custom → Releases** seçin.
+**9,99 USD · Tek seferlik ödeme · Abonelik yok**
+
+Satış henüz başlamadı. Yayın duyurusunu almak için sayfanın üstünden **Watch → Custom → Releases** seçin.
 
 - **İstanbul.** Kız Kulesi’nin ışıkları denize yansırken yağmur damlaları cama çarpıp süzülür. Yağmur sesini isterseniz açabilirsiniz.
 - **Alp Vadisi.** Işık, kar örtüsünün ve sisin üzerinde ilerler. Pencerenizi taşıdığınızda kenarına tutunan kar dökülür. Tıklamalarınız alttaki uygulamalara ulaşır.
