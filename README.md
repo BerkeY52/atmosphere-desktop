@@ -28,11 +28,21 @@ In Istanbul, raindrops meet on the glass and slide past the lights of Maiden’s
 **Privacy.** Live weather is off by default. When enabled, it sends the selected airport code to NOAA. No location permission is required. The glass effects use the app’s artwork without sampling other windows.
 
 <details>
-<summary><strong>Download and activate · Turkish interface guide</strong></summary>
+<summary><strong>First run · English guide to the Turkish controls</strong></summary>
 
 1. Download the signed, Apple-notarized Mac app from your Gumroad receipt.
 2. We send your personal code separately after verifying your order.
 3. Paste it into **Lisans kodu** (license code) and select **Etkinleştir** (activate). Your Mac verifies the code offline. Use the same code on your second personal Mac.
+
+**Try the [window demo](https://github.com/BerkeY52/atmosphere-desktop/releases/download/v1.0.0/Atmosphere-Desktop-10s-EN.mp4) on your Mac.** Turn on **Efektler** (effects). In **Sahne seç** (choose scene), pick **Alp Vadisi · 3B**. Leave some space above an open window. Let snow collect on its frame, then drag it by the title bar.
+
+| What you want | Look for this label |
+| --- | --- |
+| Let snow fall over apps when switching tabs | Uygulamaların üzerinde kar |
+| Let snow settle along window edges | Pencerelerde kar birikimi |
+| Change snowfall and wind manually | Turn off **Canlı hava durumu**, then adjust **Kar yoğunluğu** and **Rüzgâr** |
+| Hear rain for this session | Choose **İstanbul · Kız Kulesi**, then enable **Yağmur sesi** |
+| Pause or resume | In the snowflake menu, select **Efektleri duraklat** or **Efektleri sürdür** |
 
 For help, reply to the receipt email with your order number and macOS version. Keep your code private.
 
@@ -54,6 +64,18 @@ Apple Silicon işlemcili Mac ve macOS 14 veya üzeri gerekir. Kontrol paneli Tü
 - **Gizlilik.** Gün ışığı çevrimdışı hesaplanır. Canlı hava varsayılan olarak kapalıdır. Açıldığında seçtiğiniz istasyon kodu NOAA’ya iletilir. Konum izni gerekmez.
 
 **Kurulum.** İmzalı ve Apple’ın noter denetiminden geçen uygulamayı Gumroad makbuzunuzdan indirin. Siparişinizi doğruladıktan sonra etkinleştirme kodunu ayrıca göndeririz. Kodu **Lisans kodu** alanına yapıştırıp **Etkinleştir** seçeneğine tıklayın. İkinci kişisel Mac’inizde aynı kodu kullanın. Doğrulama çevrimdışı çalışır.
+
+<details>
+<summary><strong>Videodaki pencere efektini nasıl açarım?</strong></summary>
+
+1. **Efektler** anahtarını açın. **Sahne seç** bölümünden **Alp Vadisi · 3B** seçin.
+2. **Uygulamaların üzerinde kar** ve **Pencerelerde kar birikimi** ayarlarını açın. Pencerenin üstünde boşluk bırakın. Kar birikince pencereyi başlık çubuğundan sürükleyin. [10 saniyelik örneği izleyin](https://github.com/BerkeY52/atmosphere-desktop/releases/download/v1.0.0/Atmosphere-Desktop-10s-TR.mp4).
+3. Yağış şiddetini kendiniz ayarlamak için **Canlı hava durumu** seçeneğini kapatıp **Kar yoğunluğu** ile **Rüzgâr** ayarlarını değiştirin.
+4. Yağmur sesi için **İstanbul · Kız Kulesi** sahnesinde **Yağmur sesi** seçeneğini açın. Ses ayarı yalnızca o oturumda açık kalır.
+
+Menü çubuğundaki kar tanesinden **Efektleri duraklat** veya **Efektleri sürdür** seçeneğine ulaşabilirsiniz.
+
+</details>
 
 ---
 
