@@ -1,23 +1,25 @@
 # Atmosphere Desktop
 
-**Rain on the Bosphorus. Snow on your windows.**<br>
-A desktop weather app for Apple Silicon Macs · 0.9.0 Beta 10 · [Türkçe](#türkçe)
+**Snow on your windows. Rain on the Bosphorus.**  
+Mac preview · 0.9.0 Beta 10 · [Türkçe](#türkçe)
 
-![Istanbul’s Maiden’s Tower at sunset, seen through rain sliding down glass](istanbul.webp)
+![An Alpine cabin at sunset with snow on the fir trees and the roof](alpine.webp)
 
 [Watch the 14-second preview in HD](preview.mp4)
 
 **US$9.99 · One-time purchase · No subscription**
 
-Sales have not started. To hear when the paid Mac edition launches, choose **Watch → Custom → Releases** at the top of this repository.
+One person may use all 1.x versions indefinitely on up to two personal Macs. The paid edition requires an Apple Silicon Mac running macOS 14 or later. The control panel is in Turkish. After we verify your purchase, we send your activation code separately. Your Mac checks the code offline.
+
+**Sales have not started.** To get the launch announcement, choose **Watch → Custom → Releases** at the top of this repository.
 
 ## A window onto the weather
 
-Choose Istanbul and watch the last light fade from the water. Drops spread against the glass, draw together and slide down, catching the light of the tower. Turn on the sound of rain or keep the room quiet.
-
-![The Alpine valley in low winter sunlight with a cabin, fir trees and drifting snow](alpine.webp)
-
 In the 3D Alpine valley, daylight moves across the hills and through the mist. Snow settles on branches and roofs. Move a Mac window and the snow on its edges tumbles off. Your clicks still reach the apps underneath.
+
+![Maiden’s Tower reflected in the Bosphorus, seen through raindrops on glass](istanbul.webp)
+
+Choose Istanbul and watch the last light fade from the water. Drops spread against the glass, draw together and slide down, catching the light of the tower. Turn on the sound of rain or keep the room quiet.
 
 ![A window corner as frost melts and water collects and slides away](glass.webp)
 
@@ -35,7 +37,9 @@ In the 3D Alpine valley, daylight moves across the hills and through the mist. S
 
 **9,99 USD · Tek seferlik ödeme · Abonelik yok**
 
-Satış henüz başlamadı. Yayın duyurusunu almak için sayfanın üstünden **Watch → Custom → Releases** seçin.
+Bir kullanıcı, tüm 1.x sürümlerini en fazla iki kişisel Mac’inde süresiz kullanabilir. Ücretli sürüm için Apple Silicon işlemcili Mac ve macOS 14 veya üzeri gerekir. Kontrol paneli Türkçedir. Siparişiniz doğrulandıktan sonra etkinleştirme kodunuzu ayrıca göndereceğiz. Kod çevrimdışı doğrulanır.
+
+**Satış henüz başlamadı.** Yayın duyurusunu almak için sayfanın üstünden **Watch → Custom → Releases** seçin.
 
 - **İstanbul.** Kız Kulesi’nin ışıkları denize yansırken yağmur damlaları cama çarpıp süzülür. Yağmur sesini isterseniz açabilirsiniz.
 - **Alp Vadisi.** Işık, kar örtüsünün ve sisin üzerinde ilerler. Pencerenizi taşıdığınızda kenarına tutunan kar dökülür. Tıklamalarınız alttaki uygulamalara ulaşır.
