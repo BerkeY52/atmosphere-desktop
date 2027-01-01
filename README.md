@@ -1,17 +1,18 @@
 # Atmosphere Desktop
 
 **Snow on your windows. Rain on the Bosphorus.**  
-Mac preview · 0.9.0 Beta 10 · [Türkçe](#türkçe)
+Version 1.0.0 · Apple Silicon · macOS 14 or later · Turkish controls · [Türkçe](#türkçe)
 
 ![An Alpine cabin at sunset with snow on the fir trees and the roof](alpine.webp)
 
 [Watch the 14-second preview in HD](preview.mp4)
 
-**US$9.99 · One-time purchase · No subscription**
+[**Get Atmosphere Desktop for Mac · US$9.99**](https://berkeyaykin.gumroad.com/l/atmosphere-desktop)  
+One-time purchase · No subscription
 
-One person may use all 1.x versions indefinitely on up to two personal Macs. The paid edition requires an Apple Silicon Mac running macOS 14 or later. The control panel is in Turkish. After we verify your purchase, we send your activation code separately. Your Mac checks the code offline.
+One person may use all 1.x versions indefinitely on up to two personal Macs.
 
-**Sales have not started.** To get the launch announcement, choose **Watch → Custom → Releases** at the top of this repository.
+Download the signed, Apple-notarized app from your Gumroad receipt. After we verify your order, we send your personal code separately. Paste it into **Lisans kodu** and select **Etkinleştir**. Your Mac verifies the code offline.
 
 ## A window onto the weather
 
@@ -35,11 +36,12 @@ Choose Istanbul and watch the last light fade from the water. Drops spread again
 
 **Boğaz’da yağmur, pencerenizin kenarında kar.** Atmosphere Desktop, Apple Silicon işlemcili Mac’ler için geliştirilen bir masaüstü hava durumu uygulamasıdır.
 
-**9,99 USD · Tek seferlik ödeme · Abonelik yok**
+[**Mac için Atmosphere Desktop’ı satın al · 9,99 USD**](https://berkeyaykin.gumroad.com/l/atmosphere-desktop)  
+Tek seferlik ödeme · Abonelik yok
 
-Bir kullanıcı, tüm 1.x sürümlerini en fazla iki kişisel Mac’inde süresiz kullanabilir. Ücretli sürüm için Apple Silicon işlemcili Mac ve macOS 14 veya üzeri gerekir. Kontrol paneli Türkçedir. Siparişiniz doğrulandıktan sonra etkinleştirme kodunuzu ayrıca göndereceğiz. Kod çevrimdışı doğrulanır.
+Bir kullanıcı, tüm 1.x sürümlerini en fazla iki kişisel Mac’inde süresiz kullanabilir.
 
-**Satış henüz başlamadı.** Yayın duyurusunu almak için sayfanın üstünden **Watch → Custom → Releases** seçin.
+Apple Silicon işlemcili Mac ve macOS 14 veya üzeri gerekir. Kontrol paneli Türkçedir. Apple’ın noter denetiminden geçmiş imzalı uygulamayı Gumroad makbuzundaki bağlantıdan indirin. Siparişiniz doğrulandıktan sonra ayrıca göndereceğimiz kodu **Lisans kodu** alanına yapıştırıp **Etkinleştir** seçeneğine tıklayın. Kod çevrimdışı doğrulanır.
 
 - **İstanbul.** Kız Kulesi’nin ışıkları denize yansırken yağmur damlaları cama çarpıp süzülür. Yağmur sesini isterseniz açabilirsiniz.
 - **Alp Vadisi.** Işık, kar örtüsünün ve sisin üzerinde ilerler. Pencerenizi taşıdığınızda kenarına tutunan kar dökülür. Tıklamalarınız alttaki uygulamalara ulaşır.
